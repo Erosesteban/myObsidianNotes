@@ -10,9 +10,10 @@ views:
       - 作者
       - 阅读状态
       - 类型
+      - 关注度
     sort:
-      - property: file.name
-        direction: ASC
+      - property: 关注度
+        direction: DESC
       - property: 创建时间
         direction: DESC
     columnSize:
