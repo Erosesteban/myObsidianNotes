@@ -4,6 +4,9 @@ views:
     filters:
       and:
         - file.folder == "04-Archives/02-Sources"
+    order:
+      - file.name
+      - 修改时间
     sort:
-      - property: file.name
-        direction: ASC
+      - property: 创建时间
+        direction: DESC
