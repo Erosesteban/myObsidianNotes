@@ -3,7 +3,7 @@ views:
     name: 视图
     filters:
       and:
-        - file.folder == "04-Raw/Attachments"
+        - file.folder == "04-Archives/02-Sources"
     sort:
       - property: file.name
         direction: ASC
