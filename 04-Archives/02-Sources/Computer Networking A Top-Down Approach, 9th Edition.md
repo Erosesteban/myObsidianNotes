@@ -14,11 +14,11 @@
 关键字:
   - 计算机网络
 tags:
+关联文献:
+  - "[[Modern]]"
 通用标识: 978-0-13-542933-4
 创建时间: 2026-12-05T14:43:00
 修改时间: 2026-12-05T14:43:00
-关联文献:
-  - "[[Modern]]"
 ---
 
 ![[Computer Networking A Top-Down Approach, 9th Edition (James Kurose, Keith Ross).pdf]]
