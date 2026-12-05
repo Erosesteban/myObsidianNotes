@@ -15,7 +15,6 @@
   - 计算机网络
 tags:
 关联文献:
-  - "[[Calculus Early Transcendentals Metric Edition]]"
 通用标识: 978-0-13-542933-4
 创建时间: 2026-12-05T14:43:00
 修改时间: 2026-12-05T14:43:00
