@@ -4,6 +4,7 @@
 关联笔记:
 父级笔记:
 子级笔记:
+  - "[[Functions]]"
 tags:
 关联文献:
   - "[[Calculus Early Transcendentals Metric Edition]]"
