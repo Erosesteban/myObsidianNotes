@@ -5,8 +5,14 @@ views:
       and:
         - file.folder == "04-Archives/02-Sources"
     order:
+      - 标题
       - file.name
-      - 修改时间
+      - 作者
+      - 阅读状态
+      - 类型
     sort:
       - property: 创建时间
         direction: DESC
+    columnSize:
+      file.name: 182
+      note.作者: 226
