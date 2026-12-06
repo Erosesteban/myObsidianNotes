@@ -18,6 +18,7 @@ tags:
 - 函数的表示
 	- [[James Stewart]]在[[Calculus Early Transcendentals Metric Edition]]中介绍了函数的四种表示方式
 	  公式、表格、文字、图像。并定义：A function f is a rule that assigns to each element x in a set D exactly one element, called $f(x)$, in a set E. 函数表示一种依赖关系。
+	  并介绍domain、range、independent variable、dependent variable。分别为定义域、值域、自变量、因变量。
 	  **这属于共识性的内容**
 - 
 
