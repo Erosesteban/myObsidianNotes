@@ -24,8 +24,8 @@ tags:
 	- [[James Stewart]]在[[Calculus Early Transcendentals Metric Edition]]中认为
 	  THE FUNDAMENTAL OBJECTS THAT WE deal with in calculus are functions.
 	  Functions arise whenever one quantity depends on another. 
-	  函数是微积分
-- 问题/概念2
+	  函数是解决微积分问题的最基础的对象，它是用来表述一种依赖关系的。
+- 
 
 # 关键结论/共识
 - xx，链接
