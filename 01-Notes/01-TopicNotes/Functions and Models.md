@@ -22,7 +22,9 @@ tags:
 	  并介绍domain、range、independent variable、dependent variable。分别为定义域、值域、自变量、因变量。
 	  piecewise defined function, 分段函数。
 	  函数的表示必须一个自变量仅有唯一的值对应
-	  even
+	  even function: $f(-x) = f(x)$; odd function $f(-x)=-f(x)$.
+	  A function f is called increasing on an interval I if  $f(x_1)< f(x_2)$ whenever $x_1 < x_2$ in I  
+	  It is called decreasing on I if  $f(x_1)< f(x_2)$ whenever $x_1 > x_2$ in I
 	  **这属于共识性的内容**
 - 
 
