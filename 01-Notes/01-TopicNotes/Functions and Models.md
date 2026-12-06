@@ -5,7 +5,6 @@
 父级笔记:
   - "[[Calculus]]"
 子级笔记:
-  - "[[Functions and Models]]"
 tags:
 关联文献:
   - "[[Calculus Early Transcendentals Metric Edition]]"
@@ -14,7 +13,6 @@ tags:
 核心问题:
 ---
 # 主题地图
-![[Topics.base]]
 # 主线梳理
 - 什么问题/概念：
 	- 谁，在 什么文献 中，给出了怎样的 回答、定义/定理/证明；

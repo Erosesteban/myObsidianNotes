@@ -13,14 +13,18 @@ tags:
 核心问题:
 ---
 # 主题地图
-![[Topics.base]]
+[[Functions and Models]]
+
 # 主线梳理
 - [[Calculus]]
 	- [[James Stewart]]在[[Calculus Early Transcendentals Metric Edition]]中对calculus表述
 	  At its core, calculus revolves around two key problems involving the graphs of functions—the area problem and the tangent problem—and an unexpected relationship between them.
 	  他认为微积分，是关于变化的。它的核心问题在于面积问题和切线问题，以及二者之间的关系。
 - [[Functions and Models]]
-	- 
+	- [[James Stewart]]在[[Calculus Early Transcendentals Metric Edition]]中认为
+	  THE FUNDAMENTAL OBJECTS THAT WE deal with in calculus are functions.
+	  Functions arise whenever one quantity depends on another. 
+	  函数是微积分
 - 问题/概念2
 
 # 关键结论/共识
