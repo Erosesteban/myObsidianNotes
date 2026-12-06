@@ -4,7 +4,7 @@
 关联笔记:
 父级笔记:
 子级笔记:
-  - "[[Functions]]"
+  - "[[Functions and Models]]"
 tags:
 关联文献:
   - "[[Calculus Early Transcendentals Metric Edition]]"
@@ -15,8 +15,12 @@ tags:
 # 主题地图
 ![[Topics.base]]
 # 主线梳理
-- 什么问题/概念：
-	- 谁，在 什么文献 中，给出了怎样的 回答、定义/定理/证明；
+- [[Calculus]]
+	- [[James Stewart]]在[[Calculus Early Transcendentals Metric Edition]]中对calculus表述
+	  At its core, calculus revolves around two key problems involving the graphs of functions—the area problem and the tangent problem—and an unexpected relationship between them.
+	  他认为微积分，是关于变化的。它的核心问题在于面积问题和切线问题，以及二者之间的关系。
+- [[Functions and Models]]
+	- 
 - 问题/概念2
 
 # 关键结论/共识

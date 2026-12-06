@@ -3,11 +3,12 @@ views:
     name: 主题地图
     filters:
       and:
-        - 父级笔记 == ["[[Calculus]]"]
+        - 父级笔记 == []
     order:
       - file.name
       - 核心问题
       - 关联笔记
     sort: []
     columnSize:
+      file.name: 166
       note.核心问题: 238
