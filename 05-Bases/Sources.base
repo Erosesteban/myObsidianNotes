@@ -3,7 +3,7 @@ views:
     name: 视图
     filters:
       and:
-        - file.folder == "04-Archives/02-Sources"
+        - file.folder == "__Supports/00-Sources"
     order:
       - 标题
       - file.name
