@@ -17,5 +17,8 @@ tags:
 创建时间: 2026-12-05T22:25:00
 修改时间: 2026-12-05T22:25:00
 ---
+## 对应文件
 [[Calculus Early Transcendentals Metric Edition by Stewart J.pdf]]
+## 摘抄
+链接：内容
 

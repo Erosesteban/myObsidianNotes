@@ -18,5 +18,7 @@ tags:
 创建时间: 2026-12-05T14:43:00
 修改时间: 2026-12-05T14:43:00
 ---
-
-![[Computer Networking A Top-Down Approach, 9th Edition (James Kurose, Keith Ross).pdf]]
+## 对应文件
+[[Computer Networking A Top-Down Approach, 9th Edition (James Kurose, Keith Ross).pdf]]
+## 摘抄
+链接：内容
