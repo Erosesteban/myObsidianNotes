@@ -14,10 +14,12 @@
 00-Inbox/
 
 #其他
-99-Templates
-05-Bases
-04-Archives
-__Supports
+99-Templates/
+05-Bases/
+04-Archives/
+__Supports/
+01-Notes/
+02-MOCs/
 
 # ==============================================
 # 2. 可选：补充忽略 Obsidian 常见无关文件/系统文件
