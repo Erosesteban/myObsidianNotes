@@ -1,6 +1,6 @@
 ---
 类型:
-  - 主题笔记
+  - 阅读笔记
 关联笔记:
 父级笔记:
 子级笔记:
@@ -26,9 +26,6 @@ tags:
 	  Functions arise whenever one quantity depends on another. 
 	  函数是解决微积分问题的最基础的对象，它是用来表述一种依赖关系的。
 - 
-
-# 关键结论/共识
-- xx，链接
 
 
 # 日志汇总

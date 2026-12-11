@@ -1,6 +1,6 @@
 ---
 类型:
-  - 主题笔记
+  - 阅读笔记
 关联笔记:
 父级笔记:
   - "[[Calculus]]"
@@ -25,11 +25,7 @@ tags:
 	  even function: $f(-x) = f(x)$; odd function $f(-x)=-f(x)$.
 	  A function f is called increasing on an interval I if  $f(x_1)< f(x_2)$ whenever $x_1 < x_2$ in I  
 	  It is called decreasing on I if  $f(x_1)< f(x_2)$ whenever $x_1 > x_2$ in I
-	  **这属于共识性的内容**
 - 
-
-# 关键结论/共识
-- xx，链接
 
 
 # 日志汇总
