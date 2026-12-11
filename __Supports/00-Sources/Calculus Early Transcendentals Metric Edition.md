@@ -4,7 +4,7 @@
   - 图书
 作者:
   - "[[James Stewart]]"
-阅读状态:
+状态:
 关注度:
   - 低
 来源: Cengage
@@ -17,5 +17,5 @@ tags:
 创建时间: 2026-12-05T22:25:00
 修改时间: 2026-12-05T22:25:00
 ---
+[[Calculus Early Transcendentals Metric Edition by Stewart J.pdf]]
 
-![[Calculus Early Transcendentals Metric Edition by Stewart J.pdf]]

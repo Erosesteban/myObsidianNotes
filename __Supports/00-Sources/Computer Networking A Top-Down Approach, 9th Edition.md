@@ -5,8 +5,7 @@
 作者:
   - "[[James F. Kurose]]"
   - "[[Keith W. Ross]]"
-阅读状态:
-  - 未读
+状态:
 关注度:
   - 高
 来源: Pearson
